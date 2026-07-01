@@ -1,0 +1,139 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    height: 100%;
+}
+body {
+    font-family: 'Comic Neue', cursive, sans-serif;
+    background: #fff;
+    color: #000;
+    display: flex;
+    flex-direction: column;
+}
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem 2rem;
+    border-bottom: 3px solid #000;
+    flex-shrink: 0;
+}
+
+.site-name {
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+#char-count,
+#paste-id-label {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #666;
+}
+
+button {
+    font-family: 'Comic Neue', cursive, sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 0.45rem 1.4rem;
+    border-radius: 6px;
+    transition: opacity 0.1s;
+    background: #000;
+    color: #fff;
+    border: 2px solid #000;
+}
+
+button:hover   { opacity: 0.7; }
+button:active  { opacity: 0.4; }
+button:disabled { opacity: 0.3; cursor: not-allowed; }
+
+.btn-outline {
+    background: #fff;
+    color: #000;
+    border: 2px solid #000;
+}
+
+#editor-view,
+#paste-view {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    overflow: hidden;
+}
+
+.editor-wrapper {
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+}
+
+.line-numbers {
+    display: flex;
+    flex-direction: column;
+    border-right: 3px solid #000;
+    font-size: 1.1rem;
+    font-weight: 700;
+    line-height: 28px;
+    color: #aaa;
+    user-select: none;
+    text-align: right;
+    min-width: 52px;
+    padding: 24px 12px 24px 8px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.line-numbers span {
+    display: block;
+    height: 28px;
+}
+
+textarea {
+    flex: 1;
+    padding: 24px 2rem;
+    border: none;
+    outline: none;
+    resize: none;
+    font-family: 'Comic Neue', cursive, sans-serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    line-height: 28px;
+    background: #fff;
+    color: #000;
+    overflow-y: auto;
+    overflow-x: auto;
+    white-space: pre;
+}
+
+textarea::placeholder {
+    color: #ccc;
+}
+
+#paste-content {
+    flex: 1;
+    padding: 24px 2rem;
+    font-family: 'Comic Neue', cursive, sans-serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    line-height: 28px;
+    white-space: pre;
+    overflow: auto;
+    background: #fff;
+    color: #000;
+}

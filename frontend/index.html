@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pastebin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <div id="editor-view">
+        <div class="topbar">
+            <span class="site-name">Pastebin</span>
+            <div class="topbar-right">
+                <span id="char-count">0 chars · 1 line</span>
+                <button id="btn-share">Publish</button>
+            </div>
+        </div>
+        <div class="editor-wrapper">
+            <div class="line-numbers" id="line-numbers"><span>1</span></div>
+            <textarea id="editor" spellcheck="false" placeholder="Write something..."></textarea>
+        </div>
+    </div>
+
+    <div id="paste-view" style="display:none;">
+        <div class="topbar">
+            <span class="site-name">Pastebin</span>
+            <div class="topbar-right">
+                <span id="paste-id-label"></span>
+                <button id="btn-copy-link" class="btn-outline">Copy Link</button>
+                <button id="btn-raw" class="btn-outline">Raw</button>
+                <button id="btn-new">New</button>
+            </div>
+        </div>
+        <div class="editor-wrapper">
+            <div class="line-numbers" id="paste-line-numbers"><span>1</span></div>
+            <pre id="paste-content"></pre>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
